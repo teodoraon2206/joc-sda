@@ -10,7 +10,7 @@ using namespace std;
 int main() {
     ifstream fin("cuvinte.txt");
     if (!fin) {
-        cout << "Nu pot deschide fisierul\n";
+        cout << "Nu pot deschide fisierul" << endl;
         return 1;
     }
 
@@ -95,7 +95,7 @@ int main() {
             vieti--;
         }
 
-        if (vieti == 6) {
+        if (vieti == 6 && !gasit) {
             cout << R"(
         _________
         |       |
@@ -108,7 +108,7 @@ int main() {
         |
     =========)";
         }
-        else if ( vieti == 5) {
+        else if ( vieti == 5 && !gasit) {
             cout << R"(
         _________
         |       |
@@ -121,7 +121,7 @@ int main() {
         |
     =========)";
         }
-        else if ( vieti == 4) {
+        else if ( vieti == 4 && !gasit) {
             cout << R"(
         _________
         |       |
@@ -134,7 +134,7 @@ int main() {
         |
     =========)";
         }
-        else if ( vieti == 3) {
+        else if ( vieti == 3 && !gasit) {
             cout << R"(
         _________
         |       |
@@ -147,7 +147,7 @@ int main() {
         |
     =========)";
         }
-        else if ( vieti == 2) {
+        else if ( vieti == 2 && !gasit) {
             cout << R"(
         _________
         |       |
@@ -160,7 +160,7 @@ int main() {
         |
     =========)";
         }
-        else if ( vieti == 1) {
+        else if ( vieti == 1 && !gasit) {
             cout << R"(
         _________
         |       |
@@ -173,7 +173,7 @@ int main() {
         |     /   \
     =========)";
         }
-        else if ( vieti == 0) {
+        else if ( vieti == 0 && !gasit) {
             cout << R"(
       _________
       |       |
@@ -190,9 +190,10 @@ int main() {
         cout << endl;
     }
 
-    if (vieti == 0) cout << "ai murit!!! noroc data viitoare!" << endl << "cuvantul era: " << cuvant;
+    if (vieti == 0) cout << "ai murit!!! noroc data viitoare!" ;
     else if (vieti == 1) cout << "ai scapat la fix!";
     else cout << "CUVANT GHICIT!! bravo!!";
+    cout << endl << "cuvantul era: " << cuvant;
 
     return 0;
 }
